@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>eBay Live Insights: privacy policy</title>
+<meta name="description" content="Privacy policy of eBay Live Insights, an internal Chrome extension for eBay Live Account Managers.">
+<meta name="robots" content="noindex">
+<style>
+  :root {
+    --fond: #ffffff;
+    --texte: #1f2328;
+    --doux: #59636e;
+    --trait: #d1d9e0;
+    --accent: #0064d2;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fond: #0d1117;
+      --texte: #e6edf3;
+      --doux: #9198a1;
+      --trait: #30363d;
+      --accent: #4c9aff;
+    }
+  }
+  body {
+    margin: 0;
+    background: var(--fond);
+    color: var(--texte);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 16px 64px; }
+  h1 { font-size: 28px; line-height: 1.25; margin: 0 0 4px; }
+  .date { color: var(--doux); margin: 0 0 32px; }
+  h2 { font-size: 19px; margin: 36px 0 8px; padding-top: 20px; border-top: 1px solid var(--trait); }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+  code { font-size: 14px; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+<h1>eBay Live Insights: privacy policy</h1>
+<p class="date">Last updated: 14 October 2026</p>
+
+<p>eBay Live Insights is an internal Chrome extension for eBay Live Account Managers. This page explains which data it handles, where that data goes and how to delete it.</p>
+
+<h2>What the extension reads</h2>
+<p>When the user starts an update, the extension reads eBay Live pages and data on the seven eBay marketplaces it covers (ebay.fr, ebay.com, ebay.co.uk, ebay.de, ebay.it, ebay.ca, ebay.com.au). It reads them with the user's own eBay session. These pages include:</p>
+<ul>
+<li>sellers, their lives (dates, durations, view counts, categories) and their listings;</li>
+<li>the sales made during each live (items sold, prices, shipping rules, fixed-price purchase histories);</li>
+<li>for up to 5 items per live, the public eBay username of the winning buyer.</li>
+</ul>
+<p>The extension does not read browsing history, passwords, cookies or form data. It does not read any website other than the eBay domains above.</p>
+
+<h2>Where the data is stored</h2>
+<p>All data is stored only in the user's browser (<code>chrome.storage.local</code>), on the user's computer.</p>
+<ul>
+<li>The extension has no server, no account, no analytics and no tracking.</li>
+<li>No data is sent to the developer or to any third party.</li>
+<li>The only network requests go to the eBay domains above, to <code>i.ebayimg.com</code> for images, and to eBay's replay video URL when the user plays a replay.</li>
+</ul>
+<p>To group the purchases of the same buyer, the extension computes a fingerprint (HMAC-SHA256) of the buyer's eBay identifier. The key for this fingerprint is created at installation and never leaves the browser. The raw eBay identifier of the buyer is not stored.</p>
+
+<h2>How long data is kept</h2>
+<ul>
+<li>Lives and their sales: 365 days.</li>
+<li>Sellers seen on a marketplace but not in the user's portfolio: 90 days.</li>
+<li>The user's portfolio and settings: until the user removes them.</li>
+</ul>
+
+<h2>How to delete the data</h2>
+<ul>
+<li>The <strong>Reset</strong> button at the bottom of the dashboard deletes all collected data, on every marketplace. It keeps only the user's portfolio and language settings.</li>
+<li>Uninstalling the extension deletes all of its data from the browser.</li>
+</ul>
+
+<h2>Export</h2>
+<p>The <strong>Export data</strong> button saves a copy of the local database as a file on the user's computer. That file contains buyer usernames. It should be stored only in eBay-approved storage.</p>
+
+<h2>Use of the data</h2>
+<p>The data is used only for the extension's single purpose: giving eBay Live Account Managers a dashboard of the sellers they manage and of their marketplace. It is not sold. It is not used or transferred for any other purpose. It is not used to assess creditworthiness or for lending.</p>
+<p>The use of information received from eBay Live pages adheres to the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
+
+<h2>Contact</h2>
+<p><a href="mailto:ebui@ebay.com">ebui@ebay.com</a></p>
+</main>
+</body>
+</html>
