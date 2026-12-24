@@ -42,7 +42,7 @@
 <body>
 <main>
 <h1>eBay Live Insights: privacy policy</h1>
-<p class="date">Last updated: 14 October 2026</p>
+<p class="date">Last updated: 24 December 2026</p>
 
 <p>eBay Live Insights is an internal Chrome extension for eBay Live Account Managers. This page explains which data it handles, where that data goes and how to delete it.</p>
 
@@ -53,14 +53,15 @@
 <li>the sales made during each live (items sold, prices, shipping rules, fixed-price purchase histories);</li>
 <li>for up to 5 items per live, the public eBay username of the winning buyer.</li>
 </ul>
-<p>The extension does not read browsing history, passwords, cookies or form data. It does not read any website other than the eBay domains above.</p>
+<p>When the user selects <strong>Load Iris figures</strong> in a seller's details, Chrome asks for optional access to eBay's internal Iris reporting service if that permission has not already been granted. The extension uses the user's signed-in eBay session to send the selected seller's eBay username or identifier, marketplace and date range to Iris and retrieve aggregate live performance figures. Iris access depends on the user's eBay permissions.</p>
+<p>The extension does not read browsing history, passwords, cookies or form data.</p>
 
 <h2>Where the data is stored</h2>
-<p>All data is stored only in the user's browser (<code>chrome.storage.local</code>), on the user's computer.</p>
+<p>Data saved by the extension is stored only in the user's browser (<code>chrome.storage.local</code>), on the user's computer. Iris figures are displayed in the dashboard and are not saved to the local database or included in its export.</p>
 <ul>
 <li>The extension has no server, no account, no analytics and no tracking.</li>
 <li>No data is sent to the developer or to any third party.</li>
-<li>The only network requests go to the eBay domains above, to <code>i.ebayimg.com</code> for images, and to eBay's replay video URL when the user plays a replay.</li>
+<li>The only network requests go to the eBay domains above, to <code>i.ebayimg.com</code> for images, to eBay's replay video URL when the user plays a replay, and to eBay's internal Iris reporting service when the user requests Iris figures.</li>
 </ul>
 <p>To group the purchases of the same buyer, the extension computes a fingerprint (HMAC-SHA256) of the buyer's eBay identifier. The key for this fingerprint is created at installation and never leaves the browser. The raw eBay identifier of the buyer is not stored.</p>
 
@@ -82,7 +83,7 @@
 
 <h2>Use of the data</h2>
 <p>The data is used only for the extension's single purpose: giving eBay Live Account Managers a dashboard of the sellers they manage and of their marketplace. It is not sold. It is not used or transferred for any other purpose. It is not used to assess creditworthiness or for lending.</p>
-<p>The use of information received from eBay Live pages adheres to the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
+<p>The use of information received from eBay Live pages and Iris adheres to the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
 
 <h2>Contact</h2>
 <p><a href="mailto:ebui@ebay.com">ebui@ebay.com</a></p>
